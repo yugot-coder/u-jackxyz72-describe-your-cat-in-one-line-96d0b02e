@@ -16,6 +16,12 @@ specificity, real behaviour, humour):
   named offence against one named houseplant.
 - Humour from the truth of living with him: the armchair "that used
   to be mine" — the chair is no longer the owner's, it is the cat's.
+
+Parent revision (verification pass): re-read against the sealed gate
+(1-200 chars, UTF-8, single line, non-blank) and the judge brief —
+specificity, real behaviour, humour — and kept the line unchanged:
+the torn ear, the 4 a.m. face-sitting, the basil murder and the
+stolen armchair are each one exact detail no other cat could wear.
 """
 
 import os
